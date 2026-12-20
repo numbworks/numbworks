@@ -104,6 +104,17 @@ sudo dpkg -I nwbuildscli-v1.0.0-linux-amd64.deb
 sudo dpkg -s nwbuildscli
 ```
 
+#### Debian 12+: fix "Failed to launch terminal emulator" on Thunar
+
+```sh
+nano ~/.config/xfce4/helpers.rc
+```
+
+```
+TerminalEmulator=lxterminal
+TerminalEmulatorDismissed=true
+```
+
 #### Devcontainer.json mount points
 
 Windows:
